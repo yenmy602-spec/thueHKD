@@ -1,0 +1,98 @@
+{
+  "siteUrl": "https://thuehokinhdoanh.vn",
+  "crawler": {
+    "defaultMaxPages": 30,
+    "defaultMaxDepth": 2,
+    "defaultMaxCandidates": 80,
+    "requestTimeoutMs": 9000
+  },
+  "output": {
+    "dataFile": "data/articles.json",
+    "articleDir": "articles",
+    "maxArticles": 60,
+    "homeArticles": 8
+  },
+  "keywords": [
+    "thue",
+    "thuế",
+    "ho kinh doanh",
+    "hộ kinh doanh",
+    "ca nhan kinh doanh",
+    "cá nhân kinh doanh",
+    "hoa don",
+    "hóa đơn",
+    "hoa don dien tu",
+    "hóa đơn điện tử",
+    "chu ky so",
+    "chữ ký số",
+    "ke khai thue",
+    "kê khai thuế",
+    "le phi mon bai",
+    "lệ phí môn bài",
+    "thue mon bai",
+    "thuế môn bài",
+    "thue gtgt",
+    "thuế gtgt",
+    "thue tncn",
+    "thuế tncn",
+    "ma so thue",
+    "mã số thuế",
+    "doanh thu",
+    "thuong mai dien tu",
+    "thương mại điện tử",
+    "dang ky kinh doanh",
+    "đăng ký kinh doanh"
+  ],
+  "sources": [
+    {
+      "name": "Cục Thuế",
+      "url": "https://gdt.gov.vn",
+      "seeds": [
+        "https://gdt.gov.vn",
+        "https://gdt.gov.vn/wps/portal"
+      ],
+      "priority": 1,
+      "maxPages": 25,
+      "maxDepth": 2,
+      "maxCandidates": 50
+    },
+    {
+      "name": "Bộ Tài chính",
+      "url": "https://mof.gov.vn",
+      "seeds": [
+        "https://mof.gov.vn",
+        "https://mof.gov.vn/webcenter/portal/btcvn/pages_r/l/tin-bo-tai-chinh"
+      ],
+      "priority": 2,
+      "maxPages": 20,
+      "maxDepth": 2,
+      "maxCandidates": 40
+    },
+    {
+      "name": "Cổng Thông tin điện tử Chính phủ",
+      "url": "https://baochinhphu.vn",
+      "seeds": [
+        "https://baochinhphu.vn/kinh-te.htm",
+        "https://baochinhphu.vn/chinh-sach-moi.htm",
+        "https://baochinhphu.vn/doanh-nghiep.htm"
+      ],
+      "priority": 3,
+      "maxPages": 35,
+      "maxDepth": 2,
+      "maxCandidates": 80
+    },
+    {
+      "name": "Thư viện Pháp luật",
+      "url": "https://thuvienphapluat.vn",
+      "seeds": [
+        "https://thuvienphapluat.vn/chinh-sach-phap-luat-moi",
+        "https://thuvienphapluat.vn/phap-luat-doanh-nghiep",
+        "https://thuvienphapluat.vn/phap-luat/thue-phi-le-phi"
+      ],
+      "priority": 4,
+      "maxPages": 40,
+      "maxDepth": 2,
+      "maxCandidates": 90
+    }
+  ]
+}

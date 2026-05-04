@@ -1,0 +1,13 @@
+{
+  "name": "thue-ho-kinh-doanh-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "content:tax": "node scripts/tax-content-bot.mjs",
+    "content:tax:refresh": "node scripts/tax-content-bot.mjs --refresh",
+    "content:articles:render": "node scripts/tax-content-bot.mjs --render-only",
+    "content:render-home": "node scripts/render-home-articles.mjs"
+  }
+}
